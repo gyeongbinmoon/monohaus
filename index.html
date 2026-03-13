@@ -15,14 +15,7 @@
   <header class="header" id="header">
     <div class="header-inner">
       <a href="#" class="logo" onclick="resetAll()">MONO:HAUS</a>
-      <nav class="nav">
-        <a href="#" onclick="filterCategory('전체')">전체</a>
-        <a href="#" onclick="filterCategory('책상')">책상</a>
-        <a href="#" onclick="filterCategory('탁자')">탁자</a>
-        <a href="#" onclick="filterCategory('서랍')">서랍</a>
-        <a href="#" onclick="filterCategory('의자')">의자</a>
-        <a href="#" onclick="filterCategory('선반')">선반</a>
-      </nav>
+      <nav class="nav"></nav>
       <div class="header-right">
         <button class="cart-btn" onclick="toggleCart()">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
@@ -63,6 +56,18 @@
     <div class="shop-header">
       <h2 class="shop-title">All Products</h2>
       <div class="filter-bar">
+        <!-- 카테고리 필터 -->
+        <div class="filter-group">
+          <label class="filter-label">카테고리</label>
+          <div class="filter-pills" id="categoryFilters">
+            <button class="pill active" data-cat="전체" onclick="filterCategoryPill(this, '전체')">전체</button>
+            <button class="pill" data-cat="책상" onclick="filterCategoryPill(this, '책상')">책상</button>
+            <button class="pill" data-cat="탁자" onclick="filterCategoryPill(this, '탁자')">탁자</button>
+            <button class="pill" data-cat="서랍" onclick="filterCategoryPill(this, '서랍')">서랍</button>
+            <button class="pill" data-cat="의자" onclick="filterCategoryPill(this, '의자')">의자</button>
+            <button class="pill" data-cat="선반" onclick="filterCategoryPill(this, '선반')">선반</button>
+          </div>
+        </div>
         <!-- 가격 필터 -->
         <div class="filter-group">
           <label class="filter-label">가격대</label>

@@ -14,8 +14,8 @@ const PRODUCTS = [
     dimensions: '120 × 60 × 74 cm',
     materials: '파우더 코팅 스틸 프레임, MDF 상판',
     description: '군더더기 없는 직선 실루엣의 작업 책상. 파우더 코팅 스틸 프레임과 MDF 상판의 조합으로 견고함과 미니멀함을 동시에 구현했습니다.',
-    emoji: '🖥️', badge: 'New',
-    bgColor: '#eeebe6',
+    badge: 'New', bgColor: '#eeebe6',
+    imageUrl: 'https://images.unsplash.com/photo-1518455027359-f3f8164ba6bd?auto=format&fit=crop&w=600&q=80',
   },
   {
     id: 'desk-002', category: '책상',
@@ -26,8 +26,8 @@ const PRODUCTS = [
     dimensions: '140 × 70 × 75 cm',
     materials: '자작나무 합판, 파우더 코팅 스틸',
     description: '사이드 선반이 통합된 스튜디오형 데스크. 케이블 정리 홀과 내장 선반으로 작업 공간을 깔끔하게 유지할 수 있습니다.',
-    emoji: '💻', badge: null,
-    bgColor: '#e8e5e0',
+    badge: null, bgColor: '#e8e5e0',
+    imageUrl: 'https://images.unsplash.com/photo-1593642632632-72792831c573?auto=format&fit=crop&w=600&q=80',
   },
   {
     id: 'desk-003', category: '책상',
@@ -38,8 +38,8 @@ const PRODUCTS = [
     dimensions: '160 × 80 × 74 cm',
     materials: '라커 처리 MDF, 알루미늄 다리',
     description: 'L자형 코너 구조로 넓은 작업 영역을 확보한 프리미엄 데스크. 모듈형 설계로 다양한 공간 배치가 가능합니다.',
-    emoji: '🗂️', badge: 'Best',
-    bgColor: '#e2e2e2',
+    badge: 'Best', bgColor: '#e2e2e2',
+    imageUrl: 'https://images.unsplash.com/photo-1611269154421-4e27233ac5c7?auto=format&fit=crop&w=600&q=80',
   },
   // 탁자
   {
@@ -51,8 +51,8 @@ const PRODUCTS = [
     dimensions: '110 × 55 × 38 cm',
     materials: '파이버 시멘트 상판, 파우더 코팅 스틸 다리',
     description: '두툼한 상판이 인상적인 로우 커피 테이블. 콘크리트 텍스처의 표면 마감이 공간에 무게감 있는 포인트를 더합니다.',
-    emoji: '☕', badge: 'New',
-    bgColor: '#e8e6e2',
+    badge: 'New', bgColor: '#e8e6e2',
+    imageUrl: 'https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=600&q=80',
   },
   {
     id: 'table-002', category: '탁자',
@@ -63,8 +63,8 @@ const PRODUCTS = [
     dimensions: '40 × 40 × 55 cm',
     materials: '파우더 코팅 스틸',
     description: '소파 옆 또는 침실에 두기 좋은 컴팩트 사이드 테이블. 탈부착 가능한 트레이 상판이 실용성을 높입니다.',
-    emoji: '🕯️', badge: null,
-    bgColor: '#ede9e4',
+    badge: null, bgColor: '#ede9e4',
+    imageUrl: 'https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=600&q=80',
   },
   {
     id: 'table-003', category: '탁자',
@@ -75,8 +75,8 @@ const PRODUCTS = [
     dimensions: 'Ø 120 × 74 cm',
     materials: 'MDF 라커 상판, 주철 베이스',
     description: '원형 상판으로 부드러운 분위기를 연출하는 다이닝 테이블. 4~6인석 사용이 가능하며 어떤 의자와도 자연스럽게 어울립니다.',
-    emoji: '🍽️', badge: 'Best',
-    bgColor: '#ddd9d4',
+    badge: 'Best', bgColor: '#ddd9d4',
+    imageUrl: 'https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?auto=format&fit=crop&w=600&q=80',
   },
   // 서랍
   {
@@ -88,8 +88,8 @@ const PRODUCTS = [
     dimensions: '80 × 45 × 90 cm (4단)',
     materials: '라커 처리 MDF, 소프트 클로즈 레일',
     description: '4단 구성의 미니멀 서랍장. 손잡이 없는 푸시-오픈 방식으로 매끄러운 전면부를 유지합니다. 침실, 거실 어디에도 어울리는 범용 디자인.',
-    emoji: '🗃️', badge: null,
-    bgColor: '#e8e8e8',
+    badge: null, bgColor: '#e8e8e8',
+    imageUrl: 'https://images.unsplash.com/photo-1631679706909-1844bbd07221?auto=format&fit=crop&w=600&q=80',
   },
   {
     id: 'drawer-002', category: '서랍',
@@ -100,8 +100,8 @@ const PRODUCTS = [
     dimensions: '40 × 35 × 55 cm (2단)',
     materials: '오크 합판, 파우더 코팅 스틸 다리',
     description: '침대 옆에 놓기 좋은 슬림 2단 협탁 서랍. 상단에는 트레이 공간, 하단에는 서랍 수납이 가능합니다.',
-    emoji: '🌙', badge: null,
-    bgColor: '#e5e0da',
+    badge: null, bgColor: '#e5e0da',
+    imageUrl: 'https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=600&q=80',
   },
   {
     id: 'drawer-003', category: '서랍',
@@ -112,8 +112,8 @@ const PRODUCTS = [
     dimensions: '60 × 40 × 80 cm (3단)',
     materials: '고밀도 파티클 보드, 멜라민 코팅',
     description: '수평·수직 연결이 가능한 모듈형 수납장. 단독으로도, 여러 개를 조합해도 아름다운 구성이 완성됩니다.',
-    emoji: '📦', badge: 'New',
-    bgColor: '#dfe0e0',
+    badge: 'New', bgColor: '#dfe0e0',
+    imageUrl: 'https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=600&q=80&crop=left',
   },
   // 의자
   {
@@ -125,8 +125,8 @@ const PRODUCTS = [
     dimensions: 'W52 × D52 × H80 cm',
     materials: '재생 폴리프로필렌 쉘, 크롬 스틸 다리',
     description: '폴리프로필렌 쉘과 크롬 다리의 조합으로 경쾌한 무게감을 자랑하는 다이닝 체어. 실내외 모두 사용 가능하며 적층 보관이 됩니다.',
-    emoji: '🪑', badge: 'Best',
-    bgColor: '#ece9e4',
+    badge: 'Best', bgColor: '#ece9e4',
+    imageUrl: 'https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?auto=format&fit=crop&w=600&q=80',
   },
   {
     id: 'chair-002', category: '의자',
@@ -137,8 +137,8 @@ const PRODUCTS = [
     dimensions: 'W72 × D75 × H78 cm',
     materials: '오크 프레임, 고밀도 폼, 패브릭',
     description: '부드러운 커브와 넉넉한 시트감이 특징인 라운지 체어. 패브릭 시트와 오크 다리가 따뜻한 느낌을 더합니다.',
-    emoji: '🛋️', badge: null,
-    bgColor: '#e0dbd4',
+    badge: null, bgColor: '#e0dbd4',
+    imageUrl: 'https://images.unsplash.com/photo-1506439773649-6e0eb8cfb237?auto=format&fit=crop&w=600&q=80',
   },
   {
     id: 'chair-003', category: '의자',
@@ -149,8 +149,8 @@ const PRODUCTS = [
     dimensions: 'W48 × D50 × H98 cm',
     materials: '에폭시 코팅 스틸 와이어, 논슬립 고무 발',
     description: '와이어 프레임 특유의 가볍고 투명한 실루엣을 가진 바 스툴. 오픈형 주방 카운터나 홈 바에 완벽하게 어울립니다.',
-    emoji: '🍸', badge: null,
-    bgColor: '#e8e8e8',
+    badge: null, bgColor: '#e8e8e8',
+    imageUrl: 'https://images.unsplash.com/photo-1581539250439-c96689b516dd?auto=format&fit=crop&w=600&q=80',
   },
   // 선반
   {
@@ -162,8 +162,8 @@ const PRODUCTS = [
     dimensions: 'W78 × D20 × H200 cm',
     materials: '파우더 코팅 스틸 프레임, 자작나무 합판 선반',
     description: '모듈식 벽걸이 선반 시스템. 선반, 서랍, 행거 등 다양한 부속을 조합해 완전히 나만의 수납 공간을 완성할 수 있습니다.',
-    emoji: '📚', badge: 'Best',
-    bgColor: '#e2e0dc',
+    badge: 'Best', bgColor: '#e2e0dc',
+    imageUrl: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=600&q=80',
   },
   {
     id: 'shelf-002', category: '선반',
@@ -174,8 +174,8 @@ const PRODUCTS = [
     dimensions: 'W80 × D22 × H4 cm',
     materials: '오크 원목 또는 MDF 라커',
     description: '벽에 직접 부착하는 심플한 플로팅 선반. 숨겨진 브래킷으로 마치 벽에서 직접 튀어나온 듯한 깔끔한 외관을 연출합니다.',
-    emoji: '🪴', badge: null,
-    bgColor: '#ebe8e4',
+    badge: null, bgColor: '#ebe8e4',
+    imageUrl: 'https://images.unsplash.com/photo-1616047006789-b7af5afb8c20?auto=format&fit=crop&w=600&q=80',
   },
   {
     id: 'shelf-003', category: '선반',
@@ -186,8 +186,8 @@ const PRODUCTS = [
     dimensions: 'W60 × D35 × H170 cm',
     materials: '파우더 코팅 스틸, 강화 MDF 선반',
     description: '벽에 기대어 세우는 3단 스탠딩 선반. 드릴 없이 설치가 가능하며 이사나 재배치가 잦은 라이프스타일에 최적화되어 있습니다.',
-    emoji: '🌿', badge: null,
-    bgColor: '#dcdad6',
+    badge: null, bgColor: '#dcdad6',
+    imageUrl: 'https://images.unsplash.com/photo-1594563703937-fdc640497dcd?auto=format&fit=crop&w=600&q=80',
   },
 ];
 
@@ -253,7 +253,7 @@ function productCardHTML(p) {
     <div class="product-card" onclick="openModal('${p.id}')">
       <div class="product-image">
         <div class="product-image-bg" style="background:${p.bgColor}">
-          <span style="font-size:72px;opacity:0.5">${p.emoji}</span>
+          <img src="${p.imageUrl}" alt="${p.name}" loading="lazy" onerror="this.style.display='none'" />
         </div>
         ${p.badge ? `<span class="product-badge">${p.badge}</span>` : ''}
       </div>
@@ -299,6 +299,13 @@ function filterCategory(cat) {
   renderAll();
 }
 
+function filterCategoryPill(btn, cat) {
+  activeCategory = cat;
+  document.querySelectorAll('#categoryFilters .pill').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  renderAll();
+}
+
 function filterPrice(btn, val) {
   activePriceFilter = val;
   document.querySelectorAll('#priceFilters .pill').forEach(b => b.classList.remove('active'));
@@ -318,7 +325,7 @@ function resetAll() {
   activePriceFilter = '전체';
   activeColorFilter = '전체';
   document.querySelectorAll('.pill').forEach(b => b.classList.remove('active'));
-  document.querySelectorAll('.pill[data-price="전체"], .pill[data-color="전체"]').forEach(b => b.classList.add('active'));
+  document.querySelectorAll('.pill[data-price="전체"], .pill[data-color="전체"], .pill[data-cat="전체"]').forEach(b => b.classList.add('active'));
   renderAll();
   window.scrollTo({ top: 0, behavior: 'smooth' });
 }
@@ -394,7 +401,7 @@ function openModal(id) {
   const content = document.getElementById('modalContent');
   content.innerHTML = `
     <div class="modal-image" style="background:${p.bgColor}">
-      <span style="font-size:100px">${p.emoji}</span>
+      <img src="${p.imageUrl}" alt="${p.name}" style="width:100%;height:100%;object-fit:cover;display:block;" onerror="this.style.display='none'" />
     </div>
     <div class="modal-details">
       <div class="modal-cat">${p.category}</div>
