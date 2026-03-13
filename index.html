@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MONO:HAUS — Modern Furniture</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header" id="header">
+    <div class="header-inner">
+      <a href="#" class="logo" onclick="resetAll()">MONO:HAUS</a>
+      <nav class="nav">
+        <a href="#" onclick="filterCategory('전체')">전체</a>
+        <a href="#" onclick="filterCategory('책상')">책상</a>
+        <a href="#" onclick="filterCategory('탁자')">탁자</a>
+        <a href="#" onclick="filterCategory('서랍')">서랍</a>
+        <a href="#" onclick="filterCategory('의자')">의자</a>
+        <a href="#" onclick="filterCategory('선반')">선반</a>
+      </nav>
+      <div class="header-right">
+        <button class="cart-btn" onclick="toggleCart()">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/>
+            <line x1="3" y1="6" x2="21" y2="6"/>
+            <path d="M16 10a4 4 0 01-8 0"/>
+          </svg>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-content">
+      <p class="hero-sub">2025 New Collection</p>
+      <h1 class="hero-title">Less is<br/><em>More.</em></h1>
+      <p class="hero-desc">정제된 형태와 무채색의 조화.<br/>일상을 디자인하는 가구.</p>
+      <button class="hero-btn" onclick="scrollToShop()">Shop Now</button>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-shape shape-1"></div>
+      <div class="hero-shape shape-2"></div>
+      <div class="hero-shape shape-3"></div>
+      <div class="hero-label">
+        <span>Minimal</span>
+        <span>·</span>
+        <span>Modern</span>
+        <span>·</span>
+        <span>Mono</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- SHOP -->
+  <section class="shop" id="shop">
+    <div class="shop-header">
+      <h2 class="shop-title">All Products</h2>
+      <div class="filter-bar">
+        <!-- 가격 필터 -->
+        <div class="filter-group">
+          <label class="filter-label">가격대</label>
+          <div class="filter-pills" id="priceFilters">
+            <button class="pill active" data-price="전체" onclick="filterPrice(this, '전체')">전체</button>
+            <button class="pill" data-price="0-300000" onclick="filterPrice(this, '0-300000')">~30만원</button>
+            <button class="pill" data-price="300000-600000" onclick="filterPrice(this, '300000-600000')">30~60만원</button>
+            <button class="pill" data-price="600000-1000000" onclick="filterPrice(this, '600000-1000000')">60만원~</button>
+          </div>
+        </div>
+        <!-- 컬러 필터 -->
+        <div class="filter-group">
+          <label class="filter-label">컬러</label>
+          <div class="filter-pills" id="colorFilters">
+            <button class="pill active" data-color="전체" onclick="filterColor(this, '전체')">전체</button>
+            <button class="pill" data-color="White" onclick="filterColor(this, 'White')"><span class="color-dot" style="background:#fff;border:1px solid #ccc"></span>White</button>
+            <button class="pill" data-color="Grey" onclick="filterColor(this, 'Grey')"><span class="color-dot" style="background:#888"></span>Grey</button>
+            <button class="pill" data-color="Black" onclick="filterColor(this, 'Black')"><span class="color-dot" style="background:#111"></span>Black</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 카테고리별 섹션 -->
+    <div id="productSections"></div>
+  </section>
+
+  <!-- CART DRAWER -->
+  <div class="cart-overlay" id="cartOverlay" onclick="toggleCart()"></div>
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="cart-header">
+      <h3>Cart</h3>
+      <button onclick="toggleCart()" class="close-btn">✕</button>
+    </div>
+    <div class="cart-items" id="cartItems">
+      <div class="cart-empty">아직 담긴 상품이 없어요.</div>
+    </div>
+    <div class="cart-footer" id="cartFooter" style="display:none">
+      <div class="cart-total">
+        <span>합계</span>
+        <span id="cartTotal">₩0</span>
+      </div>
+      <button class="checkout-btn disabled" onclick="showCheckoutMsg()">결제하기</button>
+      <p class="checkout-notice">* 현재 결제 서비스는 준비 중입니다.</p>
+    </div>
+  </aside>
+
+  <!-- PRODUCT MODAL -->
+  <div class="modal-overlay" id="modalOverlay" onclick="closeModal()"></div>
+  <div class="modal" id="productModal">
+    <button class="modal-close" onclick="closeModal()">✕</button>
+    <div class="modal-inner" id="modalContent"></div>
+  </div>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast"></div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">MONO:HAUS</div>
+      <p class="footer-tagline">Designed for the modern living.</p>
+      <p class="footer-copy">© 2025 MONO:HAUS. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
