@@ -163,7 +163,7 @@ const PRODUCTS = [
     materials: '파우더 코팅 스틸 프레임, 자작나무 합판 선반',
     description: '모듈식 벽걸이 선반 시스템. 선반, 서랍, 행거 등 다양한 부속을 조합해 완전히 나만의 수납 공간을 완성할 수 있습니다.',
     badge: 'Best', bgColor: '#e2e0dc',
-    imageUrl: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=600&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1601628828688-632f38a5a7d0?auto=format&fit=crop&w=600&q=80',
   },
   {
     id: 'shelf-002', category: '선반',
@@ -175,7 +175,7 @@ const PRODUCTS = [
     materials: '오크 원목 또는 MDF 라커',
     description: '벽에 직접 부착하는 심플한 플로팅 선반. 숨겨진 브래킷으로 마치 벽에서 직접 튀어나온 듯한 깔끔한 외관을 연출합니다.',
     badge: null, bgColor: '#ebe8e4',
-    imageUrl: 'https://images.unsplash.com/photo-1616047006789-b7af5afb8c20?auto=format&fit=crop&w=600&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=600&q=80',
   },
   {
     id: 'shelf-003', category: '선반',
@@ -187,7 +187,7 @@ const PRODUCTS = [
     materials: '파우더 코팅 스틸, 강화 MDF 선반',
     description: '벽에 기대어 세우는 3단 스탠딩 선반. 드릴 없이 설치가 가능하며 이사나 재배치가 잦은 라이프스타일에 최적화되어 있습니다.',
     badge: null, bgColor: '#dcdad6',
-    imageUrl: 'https://images.unsplash.com/photo-1594563703937-fdc640497dcd?auto=format&fit=crop&w=600&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=600&q=80',
   },
 ];
 
@@ -468,6 +468,39 @@ function showToast(msg) {
   toast.classList.add('show');
   setTimeout(() => toast.classList.remove('show'), 2500);
 }
+
+// ---- HERO PARALLAX ----
+(function () {
+  let mouseX = 0.5, mouseY = 0.5;
+  let curX = 0.5, curY = 0.5;
+
+  document.addEventListener('mousemove', (e) => {
+    mouseX = e.clientX / window.innerWidth;
+    mouseY = e.clientY / window.innerHeight;
+  });
+
+  function lerp(a, b, t) { return a + (b - a) * t; }
+
+  function tick() {
+    curX = lerp(curX, mouseX, 0.06);
+    curY = lerp(curY, mouseY, 0.06);
+
+    const dx = (curX - 0.5) * 2;
+    const dy = (curY - 0.5) * 2;
+
+    const s1 = document.querySelector('.shape-1');
+    const s2 = document.querySelector('.shape-2');
+    const s3 = document.querySelector('.shape-3');
+
+    if (s1) s1.style.transform = `translate(calc(-50% + ${dx * 18}px), calc(-50% + ${dy * 14}px))`;
+    if (s2) s2.style.transform = `translate(${dx * -26}px, ${dy * -20}px)`;
+    if (s3) s3.style.transform = `translate(${dx * 14}px, ${dy * 24}px)`;
+
+    requestAnimationFrame(tick);
+  }
+
+  tick();
+})();
 
 // ---- HEADER SCROLL ----
 window.addEventListener('scroll', () => {

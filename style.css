@@ -207,6 +207,7 @@ img { max-width: 100%; display: block; }
 .hero-shape {
   position: absolute;
   border-radius: 2px;
+  will-change: transform;
 }
 
 .shape-1 {
